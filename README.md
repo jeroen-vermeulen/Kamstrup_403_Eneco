@@ -14,7 +14,7 @@ It shows up as a USB serial adapter using the common CH340 chipset, exposed unde
 
 The meter has a Kamstrup wired M-Bus module (DK-8660, module type HC-003-21) built into the connection compartment. It exposes a labeled terminal strip with pulse outputs (16–19), an FET output (24/25), and a separate M-Bus pair also labeled 24/25 — it's this second, M-Bus-labeled pair that the M-Bus-to-USB converter's two wires connect to (M-Bus has no polarity, so it doesn't matter which of the two wires goes to which terminal). QR code and serial number in the photo below are blanked out since they're specific to this meter.
 
-![Kamstrup wired M-Bus module with the M-Bus connection terminals highlighted](images/kamstrup-mbus-module-wiring.jpg)
+![Kamstrup wired M-Bus module with the M-Bus connection terminals highlighted](Kamstrup_403.jpg)
 
 ## Add-on: wmbusmeters
 
